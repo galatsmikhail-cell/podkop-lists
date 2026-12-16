@@ -9,3 +9,4 @@
 #
 ifconfig.me
 hh.ru
+2ip.io
