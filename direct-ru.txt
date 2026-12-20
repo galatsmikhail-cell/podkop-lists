@@ -13,3 +13,8 @@ hhid.ru
 google.ru
 infostart.ru
 hhcdn.ru
+smartcaptcha.yandexcloud.net
+yastatic.net
+yandex.ru
+vk.com
+vk.ru
