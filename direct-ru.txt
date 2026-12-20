@@ -18,3 +18,4 @@ yastatic.net
 yandex.ru
 # vk.com
 # vk.ru
+habr.com
